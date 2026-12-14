@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Terbangun Lagi — Novel oleh M. Azky Sofal Fikri</title>
+<meta name="claude:search" content="Halaman baca novel Indonesia Terbangun Lagi karya M. Azky Sofal Fikri, bergenre komedi, romance, religi, dan thriller. Tampilan buku cetak bersampul kain gelap, halaman bisa dibalik, memuat prolog dan bab 1 sampai 3. Pesan misterius tampil sebagai kutipan pesan ponsel; bab 4 segera hadir.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Instrument+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cloth:#1b2b30;--brass:#b39a62;--ivory:#e9e5da;--paper:#f3f2ee;--ink:#1f2527;--soft:#667075;--edge:#d6d4cc;--panel:rgba(31,37,39,.055);
+--disp:"Cormorant Garamond","Garamond",Georgia,serif;--body:"Newsreader",Georgia,"Times New Roman",serif;--ui:"Instrument Sans",system-ui,sans-serif;--fs:20px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1a2023;--ink:#d9d7cf;--soft:#8f999c;--edge:#2e373a;--panel:rgba(255,255,255,.05)}}
+:root[data-theme="dark"]{--paper:#1a2023;--ink:#d9d7cf;--soft:#8f999c;--edge:#2e373a;--panel:rgba(255,255,255,.05)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}html,body{height:100%;margin:0}
+body{color:var(--ink);font-family:var(--body);overflow:hidden;background:radial-gradient(ellipse 80% 70% at 50% 35%,#27393f,#0f1a1d 75%)}
+body::before{content:"";position:fixed;inset:0;opacity:.22;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--brass);z-index:50;transition:width .5s}
+.tools{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:40;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(14px,3vw,32px)}
+.tools .mark{font:italic 500 1.15rem var(--disp);color:#c9d0cf;background:none;border:0;cursor:pointer;padding:6px 0}
+.tools div{display:flex;gap:clamp(8px,2vw,22px)}
+.tools button{font:500 .8rem var(--ui);color:#aebab9;background:none;border:0;padding:8px 2px;cursor:pointer;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.tools button:hover{color:#f1ede2;border-color:var(--brass)}
+button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.stage{position:fixed;inset:0;z-index:1;display:grid;place-items:center;perspective:2600px;padding-top:46px}
+.book{position:relative;width:min(760px,95vw);height:min(calc(100dvh - 70px),1040px);transform-style:preserve-3d}
+.book::before{content:"";position:absolute;inset:6px -7px 6px 0;border-radius:2px 6px 6px 2px;background:repeating-linear-gradient(90deg,#dcd9cf 0 1px,#a9a79d 1px 2px);box-shadow:0 40px 90px rgba(0,0,0,.6),0 10px 24px rgba(0,0,0,.4)}
+.leaf{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;transform-origin:left center;backface-visibility:hidden;border-radius:2px 5px 5px 2px;background:var(--paper);transition:transform 1s cubic-bezier(.55,.05,.25,1),box-shadow 1s;scrollbar-width:thin;scrollbar-color:var(--edge) transparent;overscroll-behavior:contain}
+.leaf.past{transform:rotateY(-104deg);visibility:hidden;box-shadow:30px 0 60px rgba(0,0,0,.35);transition:transform 1s cubic-bezier(.55,.05,.25,1),box-shadow 1s,visibility 0s 1s}
+.leaf.far{visibility:hidden}
+.leaf.page{background:linear-gradient(90deg,rgba(0,0,0,.13),transparent 40px),var(--paper)}
+.inner{max-width:35rem;margin:0 auto;padding:clamp(48px,9vw,92px) clamp(24px,6vw,48px) 36px}
+.chapter header{text-align:center;margin-bottom:3rem}
+.chapter small{font:italic 500 1.15rem var(--disp);color:var(--soft)}
+.inner h2{font:500 clamp(2.1rem,6.5vw,3.1rem)/1.08 var(--disp);margin:.35rem 0 1.2rem;letter-spacing:-.005em}
+.rule{display:block;width:44px;height:1px;margin:0 auto;background:var(--brass)}
+.chapter p,.welcome p{font-size:var(--fs);line-height:1.72;margin:0;text-indent:1.5em;hyphens:auto;text-align:justify;text-wrap:pretty;font-optical-sizing:auto}
+.chapter p.lead,.chapter .stamp,.welcome p{text-indent:0}
+.chapter p.lead::first-letter{font:500 4.3em/.78 var(--disp);float:left;padding:.06em .09em 0 0;color:var(--brass)}
+.chapter .stamp{font:italic 500 1.5rem var(--disp);text-align:center;margin:2rem 0;color:var(--soft)}
+mark{background:none;color:inherit;font-weight:600;letter-spacing:.035em;font-size:.94em}
+.ping{margin:1.8rem 0;padding:14px 20px 15px;background:var(--panel);border-left:2px solid var(--brass);border-radius:2px;font:500 .95rem/1.55 var(--ui);letter-spacing:.035em}
+.ping b{display:block;font:italic 400 .88rem var(--body);letter-spacing:0;color:var(--soft);margin-bottom:5px}
+html.js .ping{opacity:0;transform:translateY(6px)}
+html.js .ping.seen{opacity:1;transform:none;transition:opacity .9s,transform .9s}
+.end{width:32px;height:1px;background:var(--brass);margin:3rem auto 0!important;text-indent:0!important}
+.pager{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:2.6rem;padding-top:1rem;border-top:1px solid var(--edge)}
+.pager button{font:italic 400 1rem var(--body);color:var(--soft);background:none;border:0;padding:6px 0;cursor:pointer;max-width:40%;text-align:inherit;transition:color .2s}
+.pager button:hover{color:var(--ink)}
+.folio{font:500 .95rem var(--disp);color:var(--soft);letter-spacing:.08em}
+.cover{background:linear-gradient(115deg,rgba(255,255,255,.05),transparent 40%),var(--cloth);color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(0,0,0,.4)}
+.cover::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.cover::after{content:"";position:absolute;inset:0 auto 0 0;width:36px;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.07) 55%,transparent)}
+.frame{position:absolute;inset:22px 22px 22px 40px;border:1px solid rgba(179,154,98,.45);pointer-events:none}
+.cv{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:clamp(56px,9vh,92px) clamp(44px,9vw,84px) clamp(50px,8vh,80px) clamp(54px,10vw,92px)}
+.dial{position:absolute;left:50%;top:44%;width:min(560px,125%);transform:translate(-50%,-50%);opacity:.5;pointer-events:none}
+.kind{position:relative;font:italic 400 1.05rem var(--disp);color:#b9c3c1;margin:0}
+.ttl{position:relative}
+.title{font:500 clamp(3.2rem,12vw,5.6rem)/.92 var(--disp);margin:0;letter-spacing:-.01em;color:var(--ivory)}
+.title i{display:block;font-weight:400;margin-left:1.2em}
+.sub{font:italic 400 1.2rem var(--disp);margin:1.4rem 0 0;color:#b9c3c1}
+.author{position:relative}
+.author p{font:500 1.35rem var(--disp);letter-spacing:.14em;margin:0 0 1.8rem}
+.author p::before{content:"";display:block;width:36px;height:1px;background:var(--brass);margin:0 auto 1.3rem}
+.open,.shut{font:500 .86rem var(--ui);letter-spacing:.06em;color:var(--ivory);background:none;border:1px solid var(--brass);border-radius:2px;padding:12px 30px;cursor:pointer;transition:background .25s,color .25s}
+.open:hover,.shut:hover{background:var(--brass);color:#142126}
+.welcome h2{text-align:center}.welcome p{margin-bottom:1.15rem}
+.welcome p:first-of-type{font-style:italic}
+.sign{font:italic 500 1.75rem var(--disp);margin-top:2rem;text-align:right}
+.sign small{display:block;font:500 .8rem var(--ui);color:var(--soft);font-style:normal;letter-spacing:.04em}
+.toc{list-style:none;padding:0;margin:2.6rem 0 0}
+.toc button{width:100%;display:flex;align-items:baseline;gap:12px;padding:13px 0;background:none;border:0;cursor:pointer;color:var(--ink);text-align:left;font-family:var(--body)}
+.toc span{font:600 1.15rem var(--disp);min-width:4.2rem}.toc em{font-size:1.08rem}
+.toc i{flex:1;border-bottom:1px dotted var(--soft);opacity:.6;transform:translateY(-4px)}
+.toc b{font:500 1rem var(--disp);color:var(--soft)}
+.toc button:hover em{color:var(--brass)}
+.toc .soon{cursor:default;color:var(--soft)}.toc .soon:hover em{color:inherit}
+.soonbox{text-align:center}
+.soonbox p{text-indent:0;text-align:center;margin:0 auto 1.1rem;max-width:30rem;font-size:var(--fs);line-height:1.75;font-style:italic;color:var(--soft)}
+.soonbox .ping{text-align:left}
+.back::after{inset:0 0 0 auto;transform:scaleX(-1)}
+.back .frame{inset:22px 40px 22px 22px}
+.back .cv{justify-content:center;gap:1.8rem;padding:clamp(56px,9vh,92px) clamp(54px,10vw,92px) clamp(50px,8vh,80px) clamp(44px,9vw,84px)}
+.back .tagline{font:italic 500 clamp(1.7rem,5vw,2.3rem)/1.2 var(--disp);margin:0;color:var(--ivory)}
+.back blockquote{margin:0;font:400 1.08rem/1.75 var(--body);color:#c7cfcc;max-width:30rem}
+.back .meta{font:500 .85rem var(--ui);letter-spacing:.03em;color:#9fabaa;margin:0}
+.code{width:112px;height:54px;background:#f1efe8 repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 4px,#111 4px 5px,transparent 5px 8px,#111 8px 11px,transparent 11px 12px,#111 12px 13px,transparent 13px 15px);background-clip:content-box;padding:8px 10px;border-radius:2px;opacity:.9}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important}html.js .ping{opacity:1;transform:none}}
+@media (max-width:560px){.book{width:100vw;height:calc(100dvh - 46px)}.book::before{display:none}.leaf{border-radius:0}.frame{inset:14px 14px 14px 30px}.back .frame{inset:14px 30px 14px 14px}.chapter p{text-align:left}.tools .mark{display:none}.tools{justify-content:flex-end}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="tools"><button class="mark" data-id="sampul">Terbangun Lagi</button>
+<div role="toolbar" aria-label="Pengaturan baca"><button data-id="daftar-isi">Daftar isi</button><button id="fm" aria-label="Perkecil huruf">A−</button><button id="fp" aria-label="Perbesar huruf">A+</button><button id="th">Terang / gelap</button></div></div>
+<main class="stage"><div class="book" id="book">
+
+<section class="leaf cover" id="sampul" aria-label="Sampul depan"><div class="frame"></div><div class="cv">
+<svg class="dial" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#b39a62"><circle cx="200" cy="200" r="190" stroke-width=".8"/><circle cx="200" cy="200" r="150" stroke-width="12" stroke-dasharray="1 77.5" stroke-opacity=".8" transform="rotate(-.3 200 200)"/><line x1="200" y1="200" x2="136" y2="84" stroke-width="1.2"/><line x1="200" y1="200" x2="278" y2="236" stroke-width="2"/></g><circle cx="200" cy="200" r="4" fill="#b39a62"/></svg>
+<p class="kind">Novel komedi, romance, religi, dan thriller</p>
+<div class="ttl"><h1 class="title">Terbangun<i>Lagi</i></h1><p class="sub">Sebuah kisah tentang kesempatan kedua</p></div>
+<div class="author"><p>M. AZKY SOFAL FIKRI</p><button class="open" data-go="next">Buka buku</button></div>
+</div></section>
+
+<section class="leaf page" id="sambutan" aria-label="Sambutan penulis"><div class="inner welcome">
+<h2>Sambutan penulis</h2><i class="rule" style="margin-bottom:2.2rem"></i>
+<p>Assalamualaikum, dan selamat datang, Pembaca.</p>
+<p>Terima kasih sudah membuka buku ini. <em>Terbangun Lagi</em> lahir dari satu pertanyaan sederhana: bagaimana jika kita diberi kesempatan kedua, tetapi tidak tahu siapa yang memberikannya, dan mengapa?</p>
+<p>Kisah ini memadukan tawa, getar hati, doa, dan teka-teki. Ada persahabatan yang menyebalkan sekaligus menenangkan, ada rasa yang belum sempat diucapkan, dan ada pesan-pesan misterius yang membuat kita bertanya: siapa yang sebenarnya sedang mengawasi?</p>
+<p>Naskah yang kamu pegang ini masih tahap pertama: Prolog dan Bab 1–3. Bab-bab selanjutnya akan menyusul secara bertahap supaya alur, karakter, dan misterinya tetap terjaga.</p>
+<p>Selamat membaca. Semoga ada satu bagian yang menemanimu, dan semoga kita semua belajar menghargai pagi yang biasa-biasa saja.</p>
+<div class="sign">M. Azky Sofal Fikri<small>Penulis</small></div>
+<nav class="pager"><button data-go="prev">‹ Sampul</button><span class="folio">1</span><button data-go="next">Daftar isi ›</button></nav></div></section>
+
+<section class="leaf page" id="daftar-isi" aria-label="Daftar isi"><div class="inner">
+<h2 style="text-align:center">Daftar isi</h2><i class="rule"></i>
+<ul class="toc"><li><button data-id="prolog"><span>Prolog</span><em>Hari Ketika Semuanya Berakhir</em><i></i><b>3</b></button></li><li><button data-id="bab-1"><span>Bab 1</span><em>Alarm Pukul Lima</em><i></i><b>4</b></button></li><li><button data-id="bab-2"><span>Bab 2</span><em>Tanggal yang Salah</em><i></i><b>5</b></button></li><li><button data-id="bab-3"><span>Bab 3</span><em>Sahabat yang Menyebalkan</em><i></i><b>6</b></button></li><li><button class="soon" disabled><span>Bab 4</span><em>Segera hadir</em><i></i><b></b></button></li></ul>
+<nav class="pager"><button data-go="prev">‹ Sambutan</button><span class="folio">2</span><button data-go="next">Prolog ›</button></nav></div></section>
+
+<section class="leaf page" id="prolog" aria-label="Prolog"><div class="inner chapter"><header><small>Prolog</small><h2>Hari Ketika Semuanya Berakhir</h2><i class="rule"></i></header>
+<p class="lead">Hujan turun seperti seseorang sedang menumpahkan seluruh isi langit. Jalanan di depan deretan ruko sudah sepi. Lampu-lampu toko padam satu per satu, menyisakan pantulan kuning yang bergetar di atas aspal basah.</p>
+<p>Raka Aditya berjalan cepat sambil sesekali melihat layar ponselnya. Pukul 22.47. Ia seharusnya sudah berada di rumah sejak satu jam lalu. Namun pesan yang baru diterimanya membuat langkahnya berbelok ke jalan kecil di belakang gedung serbaguna.</p>
+<p>Nomor itu tidak tersimpan. Tidak ada foto profil. Hanya rangkaian pesan yang datang sejak sore.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>JANGAN DATANG BESOK.</span></aside>
+<p>Raka sempat mengira itu lelucon. Ia bahkan hampir membalas dengan stiker tertawa. Tetapi pesan kedua membuat jemarinya berhenti.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>Kalau kamu masih ingin Naira baik-baik saja, jangan ulangi kesalahan yang sama.</span></aside>
+<p>Nama Naira membuat dadanya terasa sesak. Sudah lama ia berusaha tidak mengingat kejadian itu. Sudah lama pula ia meyakinkan dirinya bahwa semua yang terjadi hanyalah rangkaian kebetulan buruk. Namun malam ini, seseorang menyebut nama yang selama ini ia simpan rapat-rapat.</p>
+<p>Ponselnya bergetar lagi.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>Kamu pernah diberi kesempatan. Kamu menyia-nyiakannya.</span></aside>
+<p>Raka berhenti di bawah lampu jalan. Ia membaca kalimat itu berkali-kali. Ada bagian dari dirinya yang ingin menelepon polisi, ada bagian lain yang ingin pulang, dan ada bagian paling keras kepala yang ingin tahu siapa pengirimnya.</p>
+<p>Ia mengetik: <mark>SIAPA KAMU?</mark></p>
+<p>Pesan itu tidak terkirim. Sinyal menghilang. Sesaat kemudian, layar ponselnya menyala sendiri. Sebuah foto muncul—foto halaman belakang pesantren, diambil dari sudut yang sangat dikenalnya. Di sana ada tiga orang berdiri membelakangi kamera. Salah satunya adalah dirinya sendiri.</p>
+<p>Di balik foto tertulis satu kalimat: <mark>17 JULI. JANGAN BIARKAN PINTU ITU TERBUKA.</mark></p>
+<p>Suara langkah terdengar dari ujung gang. Raka menoleh. Seseorang berdiri jauh di bawah bayangan atap, wajahnya tidak terlihat. Raka hendak memanggil, tetapi orang itu sudah berbalik dan menghilang di antara hujan.</p>
+<p>Ponsel Raka bergetar untuk terakhir kalinya.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>Raka, kali ini jangan sampai Naira menjadi korban.</span></aside>
+<p>Ia mencoba menelepon Naira. Tidak ada jawaban. Ia mencoba lagi. Tetap tidak ada. Hujan semakin deras, dan jalanan seolah memanjang tanpa ujung.</p>
+<p>Lalu terdengar suara klakson. Cahaya putih menyapu pandangannya. Raka melangkah mundur, terpeleset, dan dunia seperti terlipat menjadi gelap.</p>
+<p>“<mark>RAKA! BANGUN!</mark>”</p>
+<p>Ia tersentak. Napasnya memburu. Langit-langit kamar yang dikenalnya menyambut pandangannya. Kipas angin tua berputar dengan bunyi berdecit. Di samping kasur, Farel berdiri sambil memegang bantal.</p>
+<p>“Akhirnya hidup juga,” kata Farel. “Gue kira lo mau jadi fosil.”</p>
+<p>Raka menatapnya. Wajah itu. Kamar itu. Kalender di dinding.</p>
+<p class="stamp">17 Juli 2025</p>
+<p>Ia meraih kalender, lalu memeriksa ponselnya. Tanggal yang sama. Tahun yang sama. Tahun yang seharusnya sudah lama ia tinggalkan.</p>
+<p>“Rel,” katanya pelan, “sekarang tanggal berapa?”</p>
+<p>Farel mengernyit. “Tujuh belas Juli. Kenapa? Lo habis kalah taruhan sama kalender?”</p>
+<p>Raka tidak menjawab. Di layar ponselnya, ada satu notifikasi dari nomor tak dikenal.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>SELAMAT PAGI, RAKA. BAGAIMANA RASANYA MENDAPATKAN KESEMPATAN KEDUA?</span></aside>
+<p>Raka menatap pesan itu sampai layar meredup. Ia tidak tahu apakah ia sedang bermimpi, diberi kesempatan, atau sedang masuk ke dalam sesuatu yang jauh lebih rumit daripada yang bisa ia pahami.</p>
+<p>Satu hal ia tahu: kali ini, ia tidak boleh mengulangi kesalahan yang sama.</p>
+<p class="end"></p><nav class="pager"><button data-go="prev">‹ Daftar isi</button><span class="folio">3</span><button data-go="next">Bab 1 ›</button></nav></div></section>
+<section class="leaf page" id="bab-1" aria-label="Bab 1"><div class="inner chapter"><header><small>Bab 1</small><h2>Alarm Pukul Lima</h2><i class="rule"></i></header>
+<p class="lead">Alarm ponsel berbunyi pukul lima tepat. Raka membuka mata sebelum bunyi itu sempat masuk ke nada ketiga. Ia menatap langit-langit kamar, memastikan dirinya masih berada di tempat yang sama.</p>
+<p>Kamar itu berantakan dengan cara yang sangat akrab: jaket sekolah menggantung di sandaran kursi, buku matematika tergeletak terbuka di lantai, dan gelas plastik bekas es teh berdiri di dekat jendela seperti monumen kecil kemalasan.</p>
+<p>Ia duduk. Telapak tangannya terasa dingin.</p>
+<p>“Jadi benar,” gumamnya.</p>
+<p>Dari luar kamar terdengar suara Ibu. “Raka! Kalau sudah bangun, jangan tidur lagi!”</p>
+<p>Kalimat sederhana itu hampir membuatnya tertawa. Dulu ia selalu menganggap teriakan Ibu sebagai gangguan. Sekarang, mendengar suara itu lagi terasa seperti menemukan barang berharga yang sempat hilang.</p>
+<p>“Iya, Bu!” jawabnya.</p>
+<p>Farel, yang menginap sejak malam sebelumnya, muncul dari balik pintu dengan rambut berdiri ke segala arah. “Lo jawab ibu gue juga nggak pernah secepat itu.”</p>
+<p>“Karena ibu lo nggak tinggal serumah sama gue.”</p>
+<p>“Alasan yang masuk akal. Sayang sekali.”</p>
+<p>Raka turun dari kasur. Ia menatap Farel sedikit lebih lama. Dalam ingatan yang ia bawa, ada masa ketika mereka tidak saling bicara selama berbulan-bulan. Ada kalimat-kalimat kasar yang dulu terasa sepele, tetapi belakangan menjadi penyesalan. Melihat Farel berdiri di hadapannya, utuh dan menyebalkan, membuat Raka ingin mengatakan bahwa ia bersyukur.</p>
+<p>Tentu saja, ia tidak mengatakannya.</p>
+<p>“Kenapa lo ngeliatin gue begitu?” Farel mundur setengah langkah. “Kalau mau minjem duit, gue lagi miskin.”</p>
+<p>“Gue cuma memastikan muka lo masih jelek.”</p>
+<p>“Aman. Konsisten sejak lahir.”</p>
+<p>Setelah mandi dan salat Subuh, Raka duduk sebentar di tepi sajadah. Ia tidak tahu doa apa yang tepat untuk keadaan seperti ini. Ia hanya meminta diberi petunjuk, dijauhkan dari keputusan buruk, dan diberi keberanian untuk memperbaiki apa yang masih bisa diperbaiki.</p>
+<p>Di meja makan, Ibu meletakkan sepiring nasi goreng. “Tumben bangun pagi. Biasanya harus dipanggil sampai tiga kali.”</p>
+<p>“Mulai sekarang mau berubah, Bu.”</p>
+<p>Ibu menatapnya sambil tersenyum tipis. “Bagus. Tapi berubahnya jangan cuma sampai hari Senin.”</p>
+<p>Farel mengangkat sendok. “Saya saksi, Bu. Kalau hari Rabu kambuh, saya siap melaporkan.”</p>
+<p>“Kamu makan saja,” kata Ibu. “Jangan mengomentari anak orang.”</p>
+<p>Raka tertawa. Ada sesuatu yang menenangkan dari pagi biasa: suara sendok, aroma nasi goreng, dan percakapan yang tidak penting. Ia ingin mengingat semuanya.</p>
+<p>Di perjalanan menuju sekolah, Raka memeriksa tanggal di ponselnya sekali lagi. 17 Juli 2025. Ia membuka galeri, mencari foto-foto lama, lalu berhenti pada satu foto kegiatan pesantren. Naira berdiri di samping papan pengumuman, mengenakan kerudung warna biru muda. Senyumnya tidak lebar, tetapi cukup untuk membuat seseorang ingin melihatnya sekali lagi.</p>
+<p>Raka menutup galeri sebelum Farel sempat mengintip.</p>
+<p>“Siapa?” tanya Farel.</p>
+<p>“Nggak ada.”</p>
+<p>“Kalau nggak ada, kenapa buru-buru ditutup? Jangan-jangan foto tagihan.”</p>
+<p>“Lo bisa nggak sehari aja nggak kepo?”</p>
+<p>“Bisa. Tapi hari ini belum.”</p>
+<p>Sekolah tampak sama seperti yang ia ingat. Gerbang besi, lapangan yang cat garisnya mulai pudar, dan pohon ketapang di dekat kantin. Raka berjalan melewati lorong kelas dengan perasaan aneh. Ia mengenali tempat itu, tetapi sekaligus merasa seperti tamu yang datang dari masa berbeda.</p>
+<p>Lalu ia melihat Naira.</p>
+<p>Gadis itu sedang berdiri dekat jendela kelas, berbicara dengan seorang teman. Rambutnya tertutup kerudung putih. Di tangannya ada buku catatan bersampul cokelat. Raka berhenti tanpa sadar.</p>
+<p>Naira menoleh. “Raka?”</p>
+<p>“Hai,” jawabnya. Terlalu singkat. Terlalu gugup.</p>
+<p>“Kamu sudah sembuh?”</p>
+<p>Raka mengangguk. “Sudah.”</p>
+<p>“Syukurlah. Kemarin katanya kamu kurang enak badan.”</p>
+<p>Ia ingat kejadian itu. Dalam hidup yang ia tinggalkan, percakapan ini berlangsung biasa saja. Namun sekarang, ia memperhatikan hal-hal kecil: cara Naira menyelipkan buku ke dada, cara ia mengucapkan syukurlah, dan cara pagi memantul di kaca jendela di belakangnya.</p>
+<p>Farel muncul di antara mereka. “Kalau sudah selesai saling menyapa, boleh nggak kita masuk? Saya belum sarapan kedua.”</p>
+<p>Naira tertawa. “Kamu memang belum pernah kenyang, Rel?”</p>
+<p>“Pernah. Waktu demam.”</p>
+<p>Bel masuk berbunyi. Naira pamit dan masuk kelas. Raka baru hendak mengikuti ketika ponselnya bergetar.</p>
+<p>Nomor tak dikenal.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>JANGAN PERCAYA KEPADA ORANG YANG PERTAMA KALI MENYAMBUTMU PAGI INI.</span></aside>
+<p>Raka mengangkat kepala. Farel berdiri di sampingnya, masih dengan senyum lebar.</p>
+<p>“Kantin, yuk?”</p>
+<p>Raka menatap sahabatnya. Ia ingin percaya. Ia ingin menjalani hari seperti biasa. Tetapi pesan itu menempel di pikirannya seperti noda yang tidak bisa dihapus.</p>
+<p>“Rak?”</p>
+<p>“Iya. Ayo.”</p>
+<p>Mereka berjalan menuju kelas. Raka memasukkan ponsel ke saku, sementara di layar yang mulai gelap muncul satu notifikasi baru.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>KAMU SUDAH DIPERINGATKAN.</span></aside>
+<p class="end"></p><nav class="pager"><button data-go="prev">‹ Prolog</button><span class="folio">4</span><button data-go="next">Bab 2 ›</button></nav></div></section>
+<section class="leaf page" id="bab-2" aria-label="Bab 2"><div class="inner chapter"><header><small>Bab 2</small><h2>Tanggal yang Salah</h2><i class="rule"></i></header>
+<p class="lead">Sepanjang pelajaran pertama, Raka tidak benar-benar mendengar penjelasan guru. Matanya tertuju pada papan tulis, tetapi pikirannya berlari ke tempat lain: tahun yang hilang, pesan yang datang, dan peringatan agar tidak mempercayai orang yang pertama menyambutnya pagi itu.</p>
+<p>Ia mencatat tanggal di sudut buku. 17/07/2025. Lalu menuliskannya lagi. Dan sekali lagi.</p>
+<p>“Kalau kamu menulis tanggal sebanyak itu, kalender sekolah tidak akan berubah,” bisik Farel.</p>
+<p>Raka menutup buku. “Gue lagi memastikan sesuatu.”</p>
+<p>“Memastikan apa? Bahwa hari ini Kamis? Itu sudah diumumkan wali kelas.”</p>
+<p>“Rel, serius.”</p>
+<p>Farel menoleh. Barangkali baru kali itu ia mendengar nada suara Raka seperti itu. “Oke. Nanti cerita.”</p>
+<p>Jam istirahat, Raka pergi ke perpustakaan. Ia membuka komputer katalog dan mencari tanggal kegiatan yang ia ingat. Sebagian dokumen belum diunggah. Sebagian lain memiliki tanggal yang berbeda dari ingatannya. Ia menemukan daftar kegiatan pesantren untuk akhir pekan berikutnya, tetapi nama-nama panitia membuatnya terdiam.</p>
+<p>Naira. Ardan. Bima.</p>
+<p>Tiga nama itu muncul berdekatan. Raka mengenal Naira dan Ardan. Bima hanya samar-samar. Dalam ingatannya, nama Bima berkaitan dengan sebuah buku catatan yang hilang.</p>
+<p>Ia menyalin nama itu ke buku kecil.</p>
+<p>“Lagi cari apa?”</p>
+<p>Raka menoleh. Naira berdiri di ujung meja sambil membawa dua buku.</p>
+<p>“Data kegiatan,” jawab Raka.</p>
+<p>“Kegiatan pesantren?”</p>
+<p>“Iya. Kamu panitia?”</p>
+<p>Naira mengangguk. “Aku bantu bagian dokumentasi. Kamu mau ikut?”</p>
+<p>Raka hampir menjawab terlalu cepat. “Boleh.”</p>
+<p>Naira tersenyum. “Nanti aku kirim informasinya.”</p>
+<p>Ia pergi sebelum Raka sempat bertanya lebih banyak. Raka menatap buku catatannya. Di sebelah nama Bima, ia menulis satu pertanyaan: apa yang terjadi pada 17 Juli?</p>
+<p>Sore harinya, ia pulang bersama Farel. Jalanan ramai oleh kendaraan dan pedagang yang baru membuka lapak. Farel bercerita tentang pertandingan futsal, guru olahraga, dan seorang siswa yang mengaku bisa menghabiskan sepuluh porsi bakso. Raka hanya menanggapi sesekali.</p>
+<p>“Lo beneran nggak apa-apa?” tanya Farel akhirnya.</p>
+<p>“Gue mau cerita, tapi mungkin lo nggak bakal percaya.”</p>
+<p>“Coba dulu. Gue pernah percaya teman gue bisa mengerjakan tugas kelompok. Jadi standar kepercayaan gue sudah rendah.”</p>
+<p>Raka berhenti di depan warung. Ia menimbang-nimbang kata. Kalau ia bercerita bahwa dirinya pernah hidup melewati hari ini, apakah Farel akan menganggapnya bercanda? Kalau ia diam, bagaimana jika pesan itu benar-benar membahayakan seseorang?</p>
+<p>“Gue merasa pernah mengalami semua ini,” katanya pelan. “Bukan deja vu biasa. Gue ingat hal-hal yang belum terjadi.”</p>
+<p>Farel tidak langsung menjawab. Ia mengambil minuman dari kulkas warung, membayar, lalu menyerahkan satu botol kepada Raka.</p>
+<p>“Minum dulu. Kalau sudah agak dingin, ceritain dari awal.”</p>
+<p>Raka menceritakan mimpi tentang hujan, pesan, dan tanggal yang sama. Ia tidak menyebut semua detail tentang Naira. Farel mendengarkan tanpa memotong, sesuatu yang jarang ia lakukan.</p>
+<p>Setelah selesai, Farel mengusap dagunya. “Jadi menurut lo, lo balik ke masa lalu?”</p>
+<p>“Gue nggak tahu.”</p>
+<p>“Oke. Ada dua kemungkinan. Pertama, lo benar-benar mengalami sesuatu yang aneh. Kedua, lo kurang tidur dan kebanyakan nonton film.”</p>
+<p>“Makasih, sangat membantu.”</p>
+<p>“Tunggu. Gue belum selesai. Apa pun penyebabnya, kita cek dulu hal yang bisa dicek. Tanggal, foto, pesan, orang-orang yang lo ingat. Jangan langsung menyimpulkan.”</p>
+<p>Raka menatapnya. “Lo percaya?”</p>
+<p>“Gue percaya lo sedang takut. Itu cukup buat gue nemenin.”</p>
+<p>Kalimat itu sederhana, tetapi membuat sesuatu di dada Raka melunak.</p>
+<p>Malamnya, setelah membantu Ibu membereskan dapur dan menyiapkan buku untuk esok hari, Raka membuka catatan. Ia menuliskan hal-hal yang masih ia ingat dari masa depan. Ia tidak ingin mengandalkan ingatan yang mungkin berubah. Ia juga menulis satu aturan: jangan menuduh siapa pun tanpa bukti.</p>
+<p>Pukul 21.16, ponselnya menyala.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>KAMU TERLALU BANYAK MENULIS.</span></aside>
+<p>Raka menegakkan badan. Ia belum menceritakan catatan itu kepada siapa pun.</p>
+<p>Ia mengetik: <mark>SIAPA KAMU?</mark></p>
+<p>Balasan datang beberapa detik kemudian.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>ORANG YANG TAHU KAMU TIDAK SEHARUSNYA ADA DI HARI INI.</span></aside>
+<p>Raka merasakan telapak tangannya dingin. Ia memotret pesan itu dan mengirimkannya kepada Farel.</p>
+<p>Balasan Farel datang cepat: “Besok kita cari tahu. Tapi sekarang tidur. Kalau besok lo jadi zombie, investigasi kita bubar.”</p>
+<p>Raka meletakkan ponsel. Ia mematikan lampu dan mencoba memejamkan mata.</p>
+<p>Namun tepat sebelum tidur, ia mendengar bunyi notifikasi sekali lagi.</p>
+<p>Sebuah foto masuk. Foto buku catatannya sendiri, diambil dari atas meja kamar.</p>
+<p>Di bawahnya tertulis: <mark>AKU BISA MELIHAT APA YANG KAMU TULIS.</mark></p>
+<p class="end"></p><nav class="pager"><button data-go="prev">‹ Bab 1</button><span class="folio">5</span><button data-go="next">Bab 3 ›</button></nav></div></section>
+<section class="leaf page" id="bab-3" aria-label="Bab 3"><div class="inner chapter"><header><small>Bab 3</small><h2>Sahabat yang Menyebalkan</h2><i class="rule"></i></header>
+<p class="lead">Pagi berikutnya, Raka memeriksa jendela kamar sebelum turun dari tempat tidur. Tidak ada siapa-siapa. Pintu terkunci dari dalam. Buku catatannya masih berada di meja, tepat di tempat ia meninggalkannya.</p>
+<p>Ia memeriksa foto yang dikirim semalam. Sudut pengambilan gambar membuatnya yakin foto itu diambil dari dalam kamar. Bukan dari luar jendela. Bukan pula dari pintu.</p>
+<p>“Lo ngapain jongkok di dekat meja?”</p>
+<p>Farel berdiri di ambang pintu dengan sikat gigi di mulut.</p>
+<p>“Nyari sesuatu.”</p>
+<p>“Kalau nyari harga diri, kayaknya belum ketemu sejak kelas delapan.”</p>
+<p>Raka melempar bantal. Farel menghindar sambil tertawa.</p>
+<p>Di sekolah, mereka memutuskan memeriksa siapa saja yang mengetahui kegiatan pesantren. Farel membuat daftar di halaman belakang buku tulis. Daftar itu berisi nama panitia, pengurus, dan orang-orang yang pernah meminjam ruang arsip.</p>
+<p>“Kita mulai dari Ardan,” kata Raka.</p>
+<p>“Kenapa Ardan?”</p>
+<p>“Namanya muncul di dokumen. Dan gue punya ingatan bahwa dia ada hubungannya dengan kejadian nanti.”</p>
+<p>“Ingatan masa depan atau ingatan mimpi?”</p>
+<p>“Dua-duanya bikin pusing.”</p>
+<p>Mereka menemukan Ardan di dekat lapangan. Ia sedang berbicara dengan dua siswa lain. Ketika melihat Raka, ia mengangguk singkat, lalu pamit kepada teman-temannya.</p>
+<p>“Ada apa?” tanyanya.</p>
+<p>Raka berusaha terdengar santai. “Lo ikut kegiatan pesantren minggu depan?”</p>
+<p>“Iya. Kenapa?”</p>
+<p>“Kenal Bima?”</p>
+<p>Wajah Ardan berubah tipis. Hanya sesaat, tetapi Raka menangkapnya.</p>
+<p>“Kenal. Dulu satu tim dokumentasi.”</p>
+<p>“Sekarang dia di mana?”</p>
+<p>“Nggak tahu. Katanya pindah.”</p>
+<p>“Katanya siapa?”</p>
+<p>Ardan memasukkan tangan ke saku. “Lo mau wawancara gue atau ada tugas?”</p>
+<p>Farel menyela, “Kalau wawancara, kami belum punya konsumsi. Tapi bisa dibayar pakai doa.”</p>
+<p>Ardan tidak tertawa. “Gue harus masuk kelas.”</p>
+<p>Ia pergi meninggalkan mereka.</p>
+<p>“Dia tahu sesuatu,” kata Raka.</p>
+<p>Farel mengangguk. “Atau dia cuma nggak suka ditanya-tanya sebelum sarapan.”</p>
+<p>Raka menoleh. “Lo selalu punya alasan buat semua orang?”</p>
+<p>“Bukan alasan. Kemungkinan. Kita butuh bukti, bukan cuma perasaan.”</p>
+<p>Saat istirahat kedua, Raka kembali ke kelas untuk mengambil buku catatannya. Ia yakin sudah memasukkannya ke tas, tetapi buku itu tergeletak di meja paling belakang. Di halaman terakhir ada tulisan yang tidak ia kenal.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>KITA PERNAH BERTEMU, SEBELUM KAMU LUPA.</span></aside>
+<p>Raka meraba kertas itu. Tinta masih tampak baru.</p>
+<p>“Itu tulisan siapa?” Farel bertanya dari belakang.</p>
+<p>“Bukan tulisan gue.”</p>
+<p>Farel memeriksa halaman itu. “Mungkin ada yang sengaja masuk kelas.”</p>
+<p>“Pintu kelas tadi dikunci?”</p>
+<p>“Nggak. Banyak orang keluar masuk.”</p>
+<p>Raka memotret tulisan itu. Ia ingin marah, tetapi kemarahan tidak akan memberinya jawaban. Ia mengingat aturan yang ia tulis sendiri: jangan menuduh tanpa bukti.</p>
+<p>Sepulang sekolah, Farel mengembalikan buku itu kepada Raka. “Tadi ada yang mau lihat buku lo.”</p>
+<p>Raka berhenti berjalan. “Siapa?”</p>
+<p>“Ardan.”</p>
+<p>“Dia bilang apa?”</p>
+<p>“Nanya buku itu punya siapa. Gue bilang punya lo, terus gue nggak kasih.”</p>
+<p>“Kenapa nggak bilang dari tadi?”</p>
+<p>“Karena lo lagi ngobrol sama Naira. Gue pikir itu lebih penting buat kesehatan jantung lo.”</p>
+<p>Raka menghela napas. “Rel, serius.”</p>
+<p>“Gue serius. Dia kelihatan panik waktu gue bilang nggak bisa pinjamkan.”</p>
+<p>Mereka berhenti di depan gerbang sekolah. Raka menatap jalan yang mulai ramai. Ia mulai memahami bahwa orang-orang di sekitarnya mungkin menyimpan bagian cerita yang berbeda-beda. Tidak semua orang yang diam berarti bersalah. Tidak semua orang yang membantu berarti jujur.</p>
+<p>Malam itu, Raka mengirim pesan kepada Ardan. Ia hanya bertanya apakah mereka bisa bicara besok. Pesan terbaca, tetapi tidak dibalas.</p>
+<p>Beberapa menit kemudian, nomor tak dikenal mengirim pesan baru.</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>JANGAN BIARKAN FAREL MEMBUKA BUKU ITU.</span></aside>
+<p>Raka menatap tulisan tersebut. Ia menoleh ke meja. Buku catatannya tergeletak tertutup. Di luar kamar, suara Farel terdengar sedang berbicara lewat telepon dengan seseorang.</p>
+<p>Raka tidak tahu siapa yang harus ia percaya. Tetapi ia tahu satu hal: kali ini, ia tidak akan menghadapi semuanya sendirian.</p>
+<p class="end"></p><nav class="pager"><button data-go="prev">‹ Bab 2</button><span class="folio">6</span><button data-go="next">Bab 4 (segera hadir) ›</button></nav></div></section>
+
+<section class="leaf page" id="bab-4" aria-label="Bab 4"><div class="inner soonbox chapter">
+<header><small>Bab 4</small><h2>Segera hadir</h2><i class="rule"></i></header>
+<p>Raka masih mencari tahu siapa yang bisa ia percaya, dan penulisnya masih menyusun jawabannya.</p>
+<p>Bab berikutnya akan hadir secara bertahap. Sampai saat itu, simpan pertanyaanmu: siapa pengirim pesan itu?</p>
+<aside class="ping"><b>Nomor tak dikenal</b><span>SAMPAI JUMPA DI BAB BERIKUTNYA.</span></aside>
+<nav class="pager"><button data-go="prev">‹ Bab 3</button><span class="folio">7</span><button data-go="next">Sampul belakang ›</button></nav></div></section>
+
+<section class="leaf cover back" id="sampul-belakang" aria-label="Sampul belakang"><div class="frame"></div><div class="cv" style="text-align:center;align-items:center">
+<p class="tagline">Kesempatan kedua tidak datang cuma-cuma.</p>
+<blockquote>Raka terbangun pada 17 Juli 2025, hari yang seharusnya sudah lama ia tinggalkan. Pesan dari nomor tak dikenal terus datang, dan seseorang tampak tahu setiap catatan yang ia tulis. Kali ini, ia tidak boleh mengulangi kesalahan yang sama.</blockquote>
+<p class="meta">Komedi, romance, religi, dan thriller</p>
+<p class="meta">Terbangun Lagi, oleh M. Azky Sofal Fikri</p>
+<div class="code" aria-hidden="true"></div>
+<button class="shut" data-id="sampul">Kembali ke sampul depan</button>
+</div></section>
+
+</div></main>
+<script>
+document.documentElement.classList.add('js');
+var L=[].slice.call(document.querySelectorAll('.leaf')),ids=L.map(function(l){return l.id}),cur=0,bar=document.getElementById('bar'),book=document.getElementById('book');
+function go(i,u){cur=Math.max(0,Math.min(L.length-1,i));L.forEach(function(l,k){l.classList.toggle('past',k<cur);l.classList.toggle('far',k>cur+1);l.style.zIndex=200-k;l.inert=k!==cur;l.setAttribute('aria-hidden',k!==cur)});
+L[cur].scrollTop=0;prog();if(u!==false)history.replaceState(null,'','#'+ids[cur]);setTimeout(seen,80)}
+function prog(){var l=L[cur],m=l.scrollHeight-l.clientHeight,s=m>0?l.scrollTop/m:1;bar.style.width=((cur+Math.min(s,1))/(L.length-1)*100)+'%'}
+function seen(){var l=L[cur],r=l.getBoundingClientRect();[].forEach.call(l.querySelectorAll('.ping:not(.seen)'),function(p){var b=p.getBoundingClientRect();if(b.top<r.bottom-30&&b.bottom>r.top)p.classList.add('seen')})}
+L.forEach(function(l){l.addEventListener('scroll',function(){prog();seen()},{passive:true})});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-go],[data-id]');if(!b)return;var g=b.dataset.go;if(g==='next')go(cur+1);else if(g==='prev')go(cur-1);else if(b.dataset.id)go(ids.indexOf(b.dataset.id))});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+var fs=20;function sz(d){fs=Math.max(16,Math.min(27,fs+d));book.style.setProperty('--fs',fs+'px')}
+document.getElementById('fm').onclick=function(){sz(-1)};document.getElementById('fp').onclick=function(){sz(1)};
+document.getElementById('th').onclick=function(){var r=document.documentElement,d=getComputedStyle(r).getPropertyValue('--paper').trim()==='#1a2023';r.dataset.theme=d?'light':'dark'};
+addEventListener('hashchange',function(){var i=ids.indexOf(location.hash.slice(1));if(i>-1&&i!==cur)go(i,false)});
+var h=ids.indexOf(location.hash.slice(1));go(h>0?h:0,false);
+</script>
+</body>
+</html>
